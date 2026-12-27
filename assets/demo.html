@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qubix design skill: component demo</title>
+<meta name="description" content="Design tokens, components and sections from the Qubix studio design system.">
+<link rel="icon" href="qubix-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="qubix.css">
+<script src="motion.js" defer></script>
+</head>
+<body>
+
+<!-- ============================== Navbar ============================== -->
+<header class="qx-nav">
+  <div class="qx-nav__bar">
+    <div class="qx-nav__top">
+      <a class="qx-nav__logo" href="#" aria-label="Qubix home">
+        <img src="qubix-logo.png" alt="" width="28" height="28" style="border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.1)">
+        Qubix
+      </a>
+      <button class="qx-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    </div>
+    <div class="qx-nav__menu" id="menu">
+      <div>
+        <nav class="qx-nav__links" aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#library">Services</a>
+          <a href="#process">Process</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#stories">Blog</a>
+          <a href="#changelog">Changelog <span class="qx-tag">New</span></a>
+        </nav>
+        <div class="qx-nav__actions">
+          <a class="qx-nav__login" href="#">Sign in</a>
+          <a class="qx-btn qx-btn--light" href="#contact">Start a project
+            <svg class="qx-arrow" data-dir="ne" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============================== Hero ============================== -->
+<section class="qx-hero">
+  <div class="qb-hero__bg" aria-hidden="true">
+    <div class="qx-silk"></div>
+    <div class="qb-hero__scrim"></div>
+  </div>
+  <h1 class="qx-anim-up">Design, build and ship.</h1>
+  <p class="qx-hero__text qx-anim-up" style="--delay:.3s">Qubix is a founder-led studio for web design, software, AI and brand, from first sketch to production.</p>
+  <div class="qb-hero-actions qx-anim-up" style="--delay:.42s">
+    <a class="qx-btn qx-btn--light qx-btn--lg" href="#contact">Start a project
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <a class="qx-btn qx-btn--dark qx-btn--lg" href="#work">See the work
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+  <p class="qx-hint qx-anim-up" style="--delay:.52s">Colombo / remote · Booking new work for Q1 2027</p>
+
+  <div class="qx-electric qx-anim-up" style="--delay:.62s">
+    <a class="qx-announce" href="#waitlist">
+      <span class="qx-announce__icon"><img src="pairspace-logo.png" alt="" width="28" height="28"></span>
+      <span>
+        <strong>PairSpace early access is open</strong>
+        <small>One window for group projects. Join the waitlist
+          <svg class="qx-arrow" data-dir="ne" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg>
+        </small>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================== Studio window ============================== -->
+<section class="qx-section" id="studio">
+  <div class="qx-wrap">
+    <div class="qx-heading qx-heading--center">
+      <h2>One studio, every surface.</h2>
+      <p>Strategy, design, engineering and launch in one place.</p>
+    </div>
+    <div style="display:grid;place-items:center;margin-top:64px" data-reveal>
+      <div class="qx-window">
+        <div class="qx-window__search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+          <div>studio sprint<span class="qx-caret"></span></div>
+          <div class="qx-hint-r">Live <kbd class="qx-kbd">Demo</kbd></div>
+        </div>
+        <div class="qx-window__body">
+          <div class="qx-window__group">This week</div>
+          <div class="qx-row is-selected">
+            <i style="--c:#d72a2a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5ZM14 3v5h5M9 13h6M9 17h4"/></svg></i>
+            Scope agreed <span>Discovery</span><span>Call</span>
+          </div>
+          <div class="qx-row">
+            <i style="--c:#2b5eb4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7-4-4-7 7-1 5 5-1ZM16 5l3 3M4 20l4-4"/></svg></i>
+            Design reviewed <span>Direction</span><span>Demo</span>
+          </div>
+          <div class="qx-row">
+            <i style="--c:#0d6e30"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg></i>
+            Built and tested <span>Build</span><span>Demo</span>
+          </div>
+          <div class="qx-row">
+            <i style="--c:#523091"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1 3 1 5 4 4l2-2 4-4 2-2c1-3-1-5-4-4l-2 2-4 4-2 2ZM9 15l6-6"/></svg></i>
+            Shipped to production <span>Launch</span><span>Handover</span>
+          </div>
+        </div>
+        <div class="qx-window__foot">
+          <span>Open <kbd class="qx-kbd">↵</kbd></span>
+          <span>Actions <kbd class="qx-kbd">⌘</kbd><kbd class="qx-kbd">K</kbd></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Keyboard statement ============================== -->
+<section class="qx-section">
+  <div class="qx-wrap qx-keyboard">
+    <div>
+      <div class="qx-heading" style="max-width:330px">
+        <h2>Built for momentum.</h2>
+        <p>Small senior team. Weekly demos. No handoff gaps.</p>
+      </div>
+      <a class="qx-btn qx-btn--dark" href="#process" style="margin-top:48px">See how we work</a>
+    </div>
+    <div class="qx-keyboard__crop" aria-hidden="true">
+      <div class="qx-keys">
+        <div class="qx-keys__row">
+          <div class="qx-key is-dim" data-key="Digit1">1</div>
+          <div class="qx-key is-dim" data-key="Digit2">2</div>
+          <div class="qx-key is-dim" data-key="Digit3">3</div>
+          <div class="qx-key is-dim" data-key="Digit4">4</div>
+          <div class="qx-key is-dim" data-key="Digit5">5</div>
+        </div>
+        <div class="qx-keys__row">
+          <div class="qx-key qx-key--text">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></svg>
+            <span><strong>Scoped.</strong> A fixed quote before work starts.</span>
+          </div>
+          <div class="qx-key qx-key--text">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 8 4-8 4-8-4 8-4ZM4 12l8 4 8-4M4 16l8 4 8-4"/></svg>
+            <span><strong>Shown.</strong> A working demo every week.</span>
+          </div>
+          <div class="qx-key is-dim" data-key="KeyE">E</div>
+          <div class="qx-key is-dim" data-key="KeyR">R</div>
+        </div>
+        <div class="qx-keys__row">
+          <div class="qx-key qx-key--text">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14l4-4M9 7l2-2a4 4 0 0 1 6 6l-2 2M15 17l-2 2a4 4 0 0 1-6-6l2-2"/></svg>
+            <span><strong>Shipped.</strong> Handover that stays readable.</span>
+          </div>
+          <div class="qx-key is-glowing" data-key="KeyS">S</div>
+          <div class="qx-key is-dim" data-key="KeyD">D</div>
+          <div class="qx-key is-dim" data-key="KeyF">F</div>
+          <div class="qx-key is-dim" data-key="KeyG">G</div>
+        </div>
+        <div class="qx-keys__row">
+          <div class="qx-key is-dim" data-key="KeyZ">Z</div>
+          <div class="qx-key is-dim" data-key="KeyX">X</div>
+          <div class="qx-key is-dim" data-key="KeyC">C</div>
+          <div class="qx-key is-dim" data-key="KeyV">V</div>
+          <div class="qx-key is-dim" data-key="KeyB">B</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Capability reel with membership cards ============================== -->
+<section class="qx-section" id="library" style="padding-inline:0">
+  <div class="qx-wrap qx-reel-head" style="padding-inline:24px">
+    <div class="qx-heading">
+      <h2>It works across your stack.</h2>
+      <p>Websites, products, AI and brand. One team, no handoffs.</p>
+    </div>
+    <div class="qx-tabs" role="group" aria-label="Capability category">
+      <span class="qx-tabs__pill"></span>
+      <button type="button" aria-pressed="true" data-value="design">Design</button>
+      <button type="button" aria-pressed="false" data-value="engineering">Engineering</button>
+      <button type="button" aria-pressed="false" data-value="ai">AI</button>
+    </div>
+  </div>
+
+  <div class="qx-reel" id="capability-cards" tabindex="0" role="region" aria-label="Capabilities">
+    <a class="qx-tint" href="#contact" data-reveal style="--delay:100ms;--tint-a:rgb(32 35 91/.7);--tint-b:rgb(7 9 33/.7);--tint-glow:rgb(7 13 79/.05)">
+      <div class="qx-tint__head">
+        <span class="qx-tint__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18-3-3.5-3-14.5 0-18Z"/></svg></span>
+        Web design
+        <span class="qx-tint__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <p class="qx-tint__text">Sites and interfaces designed in the browser, where type, motion and breakpoints tell the truth.</p>
+      <div class="qx-tint__art">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="graphite" role="img" aria-label="Design card for Web design, member number 05, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Design</span></div>
+            <div>
+              <div class="qx-mcard__number">05</div>
+              <div class="qx-mcard__rows">
+                <div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Web design</div></div>
+                <div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a class="qx-tint" href="#contact" data-reveal style="--delay:180ms;--tint-a:rgb(74 21 75/.7);--tint-b:rgb(29 5 29/.42);--tint-glow:rgb(74 21 75/.1)">
+      <div class="qx-tint__head">
+        <span class="qx-tint__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7-4-4-7 7-1 5 5-1ZM16 5l3 3M4 20l4-4"/></svg></span>
+        Brand systems
+        <span class="qx-tint__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <p class="qx-tint__text">Identity, art direction and campaign systems that hold up across every surface.</p>
+      <div class="qx-tint__art">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="pearl" role="img" aria-label="Design card for Brand systems, member number 01, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Design</span></div>
+            <div>
+              <div class="qx-mcard__number">01</div>
+              <div class="qx-mcard__rows">
+                <div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Brand systems</div></div>
+                <div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a class="qx-tint" href="#contact" data-reveal style="--delay:260ms;--tint-a:rgb(43 94 180/.7);--tint-b:rgb(13 16 35/.42);--tint-glow:rgb(7 40 79/.1)">
+      <div class="qx-tint__head">
+        <span class="qx-tint__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+        Product UI
+        <span class="qx-tint__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <p class="qx-tint__text">Design systems, states and motion for products people open every day.</p>
+      <div class="qx-tint__art">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="graphite" role="img" aria-label="Design card for Product UI, member number 80+, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Design</span></div>
+            <div>
+              <div class="qx-mcard__number">80+</div>
+              <div class="qx-mcard__rows">
+                <div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Product UI</div></div>
+                <div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a class="qx-tint" href="#work" data-reveal style="--delay:340ms;--tint-a:rgb(58 36 120/.7);--tint-b:rgb(17 11 38/.42);--tint-glow:rgb(58 36 120/.1)">
+      <div class="qx-tint__head">
+        <span class="qx-tint__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l10-2v13M9 9l10-2"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></span>
+        Shen
+        <span class="qx-tint__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <p class="qx-tint__text">A calm home dashboard for listening stats, activity and recent tracks.</p>
+      <div class="qx-tint__art">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="pearl" role="img" aria-label="Design card for Shen, member number 04, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Design</span></div>
+            <div>
+              <div class="qx-mcard__number">04</div>
+              <div class="qx-mcard__rows">
+                <div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Shen</div></div>
+                <div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <div class="qx-wrap qx-reel-foot" style="padding-inline:24px">
+    <a class="qx-link" href="#contact">Start a project
+      <svg class="qx-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg>
+    </a>
+    <div style="display:flex;gap:12px">
+      <button class="qx-round" type="button" data-reel="#capability-cards" data-dir="-1" aria-label="Previous capabilities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+      <button class="qx-round" type="button" data-reel="#capability-cards" data-dir="1" aria-label="Next capabilities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Process bento ============================== -->
+<section class="qx-section" id="process">
+  <div class="qx-wrap qx-wrap--sm">
+    <div class="qx-title">
+      <span class="qx-eyebrow">Process</span>
+      <h2>From first call to launch</h2>
+      <p>A small, senior team and a working demo every week.</p>
+    </div>
+    <div class="qx-bento">
+      <article class="qx-card is-wide" data-reveal>
+        <div class="qx-card__visual qx-fade-b" style="display:grid;place-items:center">
+          <div class="qx-window" style="width:100%">
+            <div class="qx-window__search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+              <div>Book a scoping call<span class="qx-caret"></span></div>
+              <div class="qx-hint-r">30 min <kbd class="qx-kbd">Call</kbd></div>
+            </div>
+            <div class="qx-window__body">
+              <div class="qx-window__group">Agenda</div>
+              <div class="qx-row is-selected"><i style="--c:#d72a2a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg></i>Goals and constraints<span>Scope</span><span>10 min</span></div>
+              <div class="qx-row"><i style="--c:#2b5eb4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></i>Timeline and fixed quote<span>Plan</span><span>15 min</span></div>
+              <div class="qx-row"><i style="--c:#0d6e30"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></i>Next step and kickoff date<span>Decision</span><span>5 min</span></div>
+            </div>
+            <div class="qx-window__foot">
+              <span>Open <kbd class="qx-kbd">↵</kbd></span>
+              <span>Actions <kbd class="qx-kbd">⌘</kbd><kbd class="qx-kbd">K</kbd></span>
+            </div>
+          </div>
+        </div>
+        <h3 class="qx-card__title">A clear path from brief to launch.</h3>
+        <p class="qx-card__text">Every engagement moves through the same four checkpoints, with a working demo at each one.</p>
+      </article>
+
+      <article class="qx-card" data-reveal>
+        <div class="qx-card__visual" style="min-height:240px">
+          <div class="qx-field-demo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+            <span>Book a scoping call<span class="qx-caret"></span></span>
+          </div>
+          <ul class="qx-suggest">
+            <li>30 minutes, goals and constraints</li>
+            <li>Written scope, timeline and price</li>
+            <li>A fixed quote before work starts</li>
+          </ul>
+        </div>
+        <h3 class="qx-card__title">Start with a call.</h3>
+        <p class="qx-card__text">A 30-minute scoping call before anything is quoted.</p>
+      </article>
+
+      <article class="qx-card" data-reveal style="--delay:80ms">
+        <div class="qx-card__visual" style="min-height:240px;display:grid;align-content:center;gap:16px;font-size:15px">
+          <span class="qx-shimmer">Reading the latest build.</span>
+          <span style="color:var(--grey-200)">✓ Two comments resolved</span>
+          <span style="color:var(--grey-200)">Next demo booked</span>
+          <span style="color:var(--grey-200)">Scope stays fixed</span>
+        </div>
+        <h3 class="qx-card__title">Weekly demos.</h3>
+        <p class="qx-card__text">You see working software every week, not a status email.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Work grid ============================== -->
+<section class="qx-section" id="work">
+  <div class="qx-wrap">
+    <div class="qx-heading" style="margin-bottom:40px">
+      <h2>Built to last.</h2>
+      <p>Shen, PairSpace, F1 Fan Paddock and the studio site. Designed, built and shipped in-house.</p>
+    </div>
+    <div class="qx-grid2">
+      <a class="qb-work-tile" href="#" data-reveal>
+        <div class="qb-work-tile__img" style="display:grid;place-items:center;background:radial-gradient(80% 90% at 50% 20%,#2a1740,#0c0d0f)"><strong style="font-size:34px;letter-spacing:-.04em;color:#e9ddff">Shen</strong></div>
+        <div class="qb-work-tile__body"><span class="qb-work-tile__meta">Desktop app · 2026</span><h3 style="font-size:20px;font-weight:500;letter-spacing:-.02em">Shen</h3><p style="color:var(--grey-200);font-weight:400">A calm home dashboard for listening stats, activity and recent tracks.</p></div>
+      </a>
+      <a class="qb-work-tile" href="#" data-reveal style="--delay:80ms">
+        <div class="qb-work-tile__img" style="display:grid;place-items:center;background:radial-gradient(80% 90% at 50% 20%,#17351f,#0c0d0f)"><img src="pairspace-logo.png" alt="" width="72" height="72" style="border-radius:16px"></div>
+        <div class="qb-work-tile__body"><span class="qb-work-tile__meta">Product · In development</span><h3 style="font-size:20px;font-weight:500;letter-spacing:-.02em">PairSpace</h3><p style="color:var(--grey-200);font-weight:400">Group projects in one window: tasks, files and chat without the tab sprawl.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Testimonials ============================== -->
+<section class="qx-section" id="stories">
+  <div class="qx-wrap">
+    <div class="qx-heading qx-heading--center">
+      <h2>Made for people who ship.</h2>
+      <p>Notes from the founders behind the work.</p>
+    </div>
+    <div class="qx-people qb-people" role="group" aria-label="Client stories">
+      <button class="qx-person is-active" type="button" aria-pressed="true">
+        <img src="vihanga.jpg" alt="" width="48" height="48">
+        <span>Vihanga Nimsara</span><small>Founder, PairSpace</small>
+      </button>
+      <button class="qx-person" type="button" aria-pressed="false">
+        <img src="hansaka.jpg" alt="" width="48" height="48">
+        <span>Hansaka Nethmina</span><small>Co-founder, Qubix</small>
+      </button>
+    </div>
+    <hr class="qx-line">
+    <blockquote class="qx-quote">We replaced five group chats with <em>one window</em>. The team actually uses it every day, and onboarding a new collaborator now takes minutes.</blockquote>
+  </div>
+</section>
+
+<!-- ============================== Process panels ============================== -->
+<section class="qx-section" id="approach">
+  <div class="qx-wrap">
+    <div class="qx-heading qx-heading--center" style="margin-bottom:48px">
+      <h2>Do it once. Do it right.</h2>
+      <p>A short path from first conversation to launch day.</p>
+    </div>
+    <div class="qx-grid2">
+      <article class="qx-panel" data-reveal>
+        <div class="qx-panel__visual">
+          <span class="qx-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5ZM14 3v5h5"/></svg>scope</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" stroke="#6a6b6c" fill="none" aria-hidden="true"><path d="M4 12h16m-5-5 5 5-5 5"/></svg>
+          <span class="qx-badge">fixed quote</span>
+        </div>
+        <div class="qx-panel__body">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5ZM14 3v5h5"/></svg>Fixed-scope sprints</h3>
+          <p>A written scope and quote before work starts. No hourly guessing, no surprise invoice.</p>
+        </div>
+      </article>
+      <article class="qx-panel" data-reveal style="--delay:80ms">
+        <div class="qx-panel__visual">
+          <div class="qx-key">?</div>
+          <span style="font-size:24px;color:var(--grey-300)" aria-hidden="true">+</span>
+          <div class="qx-key is-glowing">D</div>
+        </div>
+        <div class="qx-panel__body">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></svg>Weekly demos</h3>
+          <p>Every week you use the latest build. Feedback lands while it is still cheap to change.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Feature wall ============================== -->
+<section class="qx-section">
+  <div class="qx-wrap">
+    <p class="qx-wall">
+      <span style="color:#fff">What else is in the studio?</span><br>
+      <button type="button" aria-pressed="true">It writes the launch copy.</button>
+      <button type="button" aria-pressed="false">Builds the design system.</button>
+      <button type="button" aria-pressed="false">Ships the API.</button>
+      <button type="button" aria-pressed="false">Tunes the motion.</button>
+      <button type="button" aria-pressed="false">Stays after launch.</button>
+    </p>
+  </div>
+</section>
+
+<!-- ============================== Community ============================== -->
+<section class="qx-section" id="community">
+  <div class="qx-wrap qx-wrap--sm">
+    <div class="qx-heading qx-heading--center" style="margin-bottom:56px">
+      <h2>Join in.</h2>
+      <p>Two founders, one studio. Swap notes or say hello.</p>
+    </div>
+    <div class="qx-grid2" data-reveal>
+      <a class="qx-glass" href="#contact">
+        <header><h3 style="display:flex;align-items:center;gap:12px"><img src="vihanga.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.1);object-fit:cover">Vihanga Nimsara</h3><span>Founder, PairSpace</span></header>
+        <p>Design &amp; engineering. Works directly with every client, from sketch to production.</p>
+        <span class="qx-glass__cta">Say hello<svg class="qx-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></span>
+      </a>
+      <a class="qx-glass" href="#contact">
+        <header><h3 style="display:flex;align-items:center;gap:12px"><img src="hansaka.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.1);object-fit:cover">Hansaka Nethmina</h3><span>Co-founder, Qubix</span></header>
+        <p>Software &amp; AI. Works directly with every client, from sketch to production.</p>
+        <span class="qx-glass__cta">Say hello<svg class="qx-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></span>
+      </a>
+      <a class="qx-glass" href="#newsletter">
+        <header><h3>Studio notes</h3><span>Monthly</span></header>
+        <p>Release updates, process notes and what we are building next.</p>
+        <span class="qx-glass__cta">Subscribe<svg class="qx-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></span>
+      </a>
+      <a class="qx-glass" href="#">
+        <header><h3>On X</h3><span>@qubixspace</span></header>
+        <p>Short updates between launches: what we are shipping and learning.</p>
+        <span class="qx-glass__cta">Follow<svg class="qx-arrow" data-dir="ne" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PairSpace early access ============================== -->
+<section class="qx-section" id="waitlist">
+  <div class="qx-wrap">
+    <div class="qx-card" data-reveal style="max-width:760px;margin-inline:auto;align-items:center;text-align:center;padding:48px 24px;gap:16px">
+      <img src="pairspace-logo.png" alt="PairSpace" width="56" height="56" style="border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.1)">
+      <span class="qx-eyebrow" style="margin-bottom:0">Early access</span>
+      <h2 style="font-size:clamp(32px,4vw,40px);font-weight:500;line-height:1.15;letter-spacing:-.025em">PairSpace early access is open.</h2>
+      <p style="max-width:460px;font-size:16px;line-height:1.55;color:rgba(255,255,255,.5);text-wrap:balance">One window for group projects: tasks, files and chat without the tab sprawl. Join the waitlist.</p>
+      <form class="qx-field-demo qx-fade-b" style="margin-top:16px;width:100%;max-width:460px;display:grid;grid-template-columns:1fr auto;gap:12px;height:auto;padding:0;border:0;background:none" onsubmit="return false">
+        <label for="waitlist-email" class="qx-sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+        <input id="waitlist-email" class="qx-input" type="email" name="email" autocomplete="email" placeholder="you@company.com">
+        <div class="qx-submit"><button type="submit">Join waitlist</button></div>
+      </form>
+      <p class="qx-hint" style="margin-top:0">No spam. We will only email when early access opens.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Page CTA ============================== -->
+<section class="qx-section" id="contact">
+  <div class="qx-wrap">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:56px;text-align:center">
+      <div class="qx-heading qx-heading--center">
+        <h2>Have a project in mind?</h2>
+        <p>Tell us the goal. We will come back with scope, timeline and a price.</p>
+      </div>
+      <div>
+        <a class="qx-btn qx-btn--light qx-btn--lg" href="mailto:hello@qubix.space">Start a project
+          <svg class="qx-arrow" data-dir="ne" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg>
+        </a>
+        <p class="qx-hint">hello@qubix.space · Colombo / remote</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Interface kit ============================== -->
+<section class="qx-section" id="kit" style="padding-top:0">
+  <div class="qx-wrap">
+    <div class="qx-title">
+      <span class="qx-eyebrow">Kit</span>
+      <h2>Interface kit</h2>
+      <p>Buttons, fields, overlays and states from the Qubix design system.</p>
+    </div>
+
+    <div class="qx-grid2" style="margin-bottom:32px">
+      <article class="qx-card" data-reveal style="padding:24px;gap:20px">
+        <h3 class="qx-card__title">Buttons, badges and chips</h3>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+          <button class="qx-btn qx-btn--light" type="button">Start a project</button>
+          <button class="qx-btn qx-btn--dark" type="button">See the work</button>
+          <button class="qx-btn qx-btn--ghost" type="button">Ghost</button>
+          <button class="qx-btn qx-btn--danger" type="button">Delete</button>
+          <button class="qx-btn qx-btn--light qx-btn--sm" type="button">Small</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+          <span class="qx-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></svg>Scope agreed</span>
+          <span class="qx-tag">New</span>
+          <kbd class="qx-kbd">⌘</kbd><kbd class="qx-kbd">K</kbd>
+          <span style="font:400 12px/1.6 var(--mono);color:var(--grey-200)">Mono caption</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <button class="qb-chip" type="button" aria-pressed="true">Website</button>
+          <button class="qb-chip" type="button" aria-pressed="false">Product UI</button>
+          <button class="qb-chip" type="button" aria-pressed="false">Brand</button>
+        </div>
+      </article>
+
+      <article class="qx-card qb-contact-card" data-reveal style="padding:24px;gap:14px">
+        <h3 class="qx-card__title">Fields and validation</h3>
+        <div class="qb-form-grid">
+          <div>
+            <label class="qx-label" for="kit-name">Name</label>
+            <input id="kit-name" class="qx-input" autocomplete="name" placeholder="Your name">
+          </div>
+          <div>
+            <label class="qx-label" for="kit-email">Email</label>
+            <input id="kit-email" class="qx-input" type="email" autocomplete="email" placeholder="you@company.com">
+            <p class="qx-error">Enter a valid email, like you@company.com.</p>
+          </div>
+        </div>
+        <div class="qb-form-grid">
+          <div>
+            <label class="qx-label" for="kit-budget">Budget</label>
+            <button id="kit-budget" class="qb-select-trigger" type="button" data-state="open" aria-haspopup="listbox" aria-expanded="true">
+              <span>$5k – $10k</span>
+              <svg class="qb-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div>
+            <span class="qx-label">Target launch (optional)</span>
+            <div class="qb-date-row">
+              <button class="qb-date-trigger" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Dec 29, 2026
+              </button>
+              <button class="qb-date-clear" type="button">Clear</button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <label class="qx-label" for="kit-message">What are you building?</label>
+          <textarea id="kit-message" class="qx-textarea" rows="3" placeholder="A short brief: the goal, the deadline, anything that matters."></textarea>
+        </div>
+      </article>
+    </div>
+
+    <div class="qx-grid2" style="align-items:start;margin-bottom:32px">
+      <div class="qx-menu" data-reveal role="listbox" aria-label="Project budget">
+        <div class="qx-menu__label">Project budget</div>
+        <button class="qx-menu__item" type="button" role="option" aria-selected="false">Under $5k</button>
+        <button class="qx-menu__item" type="button" role="option" aria-selected="true" aria-pressed="true">$5k – $10k
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+        </button>
+        <button class="qx-menu__item" type="button" role="option" aria-selected="false">$10k – $25k</button>
+        <button class="qx-menu__item" type="button" role="option" aria-selected="false">$25k+</button>
+        <button class="qx-menu__item" type="button" role="option" aria-selected="false">Not sure yet</button>
+      </div>
+
+      <div class="qx-cal" data-reveal role="dialog" aria-label="Target launch date">
+        <div class="qx-cal__head">
+          <button class="qx-cal__nav" type="button" aria-label="Previous month"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 4 5.7 7.3a1 1 0 0 0 0 1.4L9 12"/></svg></button>
+          December 2026
+          <button class="qx-cal__nav" type="button" aria-label="Next month"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m7 4 3.3 3.3a1 1 0 0 1 0 1.4L7 12"/></svg></button>
+        </div>
+        <div class="qx-cal__grid">
+          <span class="qx-cal__dow">Su</span><span class="qx-cal__dow">Mo</span><span class="qx-cal__dow">Tu</span><span class="qx-cal__dow">We</span><span class="qx-cal__dow">Th</span><span class="qx-cal__dow">Fr</span><span class="qx-cal__dow">Sa</span>
+          <span></span><span></span>
+          <span class="qx-cal__day is-muted">1</span><span class="qx-cal__day is-muted">2</span><span class="qx-cal__day is-muted">3</span><span class="qx-cal__day is-muted">4</span><span class="qx-cal__day is-muted">5</span>
+          <span class="qx-cal__day is-muted">6</span><span class="qx-cal__day is-muted">7</span><span class="qx-cal__day is-muted">8</span><span class="qx-cal__day is-muted">9</span><span class="qx-cal__day is-muted">10</span><span class="qx-cal__day is-muted">11</span><span class="qx-cal__day is-muted">12</span>
+          <span class="qx-cal__day is-muted">13</span><span class="qx-cal__day is-muted">14</span><span class="qx-cal__day is-muted">15</span><span class="qx-cal__day is-muted">16</span><span class="qx-cal__day is-muted">17</span><span class="qx-cal__day is-muted">18</span><span class="qx-cal__day is-muted">19</span>
+          <span class="qx-cal__day is-muted">20</span><span class="qx-cal__day is-muted">21</span><span class="qx-cal__day is-muted">22</span><span class="qx-cal__day is-muted">23</span><span class="qx-cal__day is-muted">24</span><span class="qx-cal__day is-muted">25</span><span class="qx-cal__day is-muted">26</span>
+          <span class="qx-cal__day is-muted">27</span><span class="qx-cal__day is-today">28</span><span class="qx-cal__day is-selected">29</span><span class="qx-cal__day">30</span><span class="qx-cal__day">31</span><span></span><span></span>
+        </div>
+        <div class="qx-cal__foot">
+          <span class="qx-cal__chip">29/12/2026</span>
+          <div style="display:flex;gap:8px"><button class="qx-btn--soft" type="button">Cancel</button><button class="qx-btn--soft" type="button" style="box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 0 0 1px rgba(255,255,255,.24)">Apply</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qx-grid2" style="align-items:start">
+      <article class="qx-card" data-reveal style="padding:24px;gap:16px">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="graphite" role="img" aria-label="Graphite membership card for Web design, member number 05, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Graphite</span></div>
+            <div><div class="qx-mcard__number">05</div><div class="qx-mcard__rows"><div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Web design</div></div><div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div></div></div>
+          </div>
+        </div>
+        <p class="qx-card__text">Graphite tone. Pointer tilt, foil sweep and security print.</p>
+      </article>
+      <article class="qx-card" data-reveal style="padding:24px;gap:16px">
+        <div class="qx-mcard qx-mcard--tilt qx-mcard--full" data-tone="pearl" role="img" aria-label="Pearl membership card for Brand systems, member number 01, member since 2026">
+          <div class="qx-mcard__grain"></div><div class="qx-mcard__print"></div><div class="qx-mcard__foil"></div><div class="qx-mcard__glare"></div><div class="qx-mcard__edge"></div>
+          <div class="qx-mcard__body">
+            <div class="qx-mcard__top"><span class="qx-mcard__brand"><img src="qubix-logo.png" alt="">Qubix</span><span class="qx-mcard__tier">Pearl</span></div>
+            <div><div class="qx-mcard__number">01</div><div class="qx-mcard__rows"><div><div class="qx-mcard__label">Member</div><div class="qx-mcard__value">Brand systems</div></div><div style="text-align:right"><div class="qx-mcard__label">Since</div><div class="qx-mcard__value qx-mcard__value--date">2026</div></div></div></div>
+          </div>
+        </div>
+        <p class="qx-card__text">Pearl tone. Use alternating tones inside capability cards for rhythm.</p>
+      </article>
+    </div>
+
+    <div class="qx-grid2" style="align-items:start;margin-top:32px">
+      <article class="qx-card" data-reveal style="padding:24px;gap:8px">
+        <span class="qx-badge" style="width:fit-content"><span style="width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px rgba(89,212,153,.7)"></span>Booking Q1 2027</span>
+        <div class="qb-article-body">
+          <h3 class="qx-card__title" style="font-size:24px">Notes from the studio.</h3>
+          <p>Release updates, process notes and what we are building next. Written from the work, not around it.</p>
+          <blockquote class="qb-article-quote"><p>Design in the browser, where type and motion tell the truth.</p></blockquote>
+        </div>
+      </article>
+
+      <div class="qx-faq" data-reveal>
+        <div class="qx-faq__item">
+          <button class="qx-faq__q" type="button" aria-expanded="true">What does "from" mean?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="qx-faq__a"><div><p>It is the starting point for a typical build in that tier. The final price depends on scope, and you get a fixed quote before work starts.</p></div></div>
+        </div>
+        <div class="qx-faq__item">
+          <button class="qx-faq__q" type="button" aria-expanded="false">How long does a sprint take?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="qx-faq__a"><div><p>Most sprints run two to three weeks. Studio engagements run four to eight weeks, with a working demo every week.</p></div></div>
+        </div>
+        <div class="qx-faq__item">
+          <button class="qx-faq__q" type="button" aria-expanded="false">Do you work with existing teams?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="qx-faq__a"><div><p>Yes. PairSpace and F1 Fan Paddock were built alongside existing teams, and we hand over readable systems your team can maintain.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================== Footer ============================== -->
+<footer class="qx-footer">
+  <div class="qx-footer__cols">
+    <div>
+      <h3>Studio</h3>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#library">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#community">Team</a></li>
+        <li><a href="#waitlist">PairSpace</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#stories">Blog</a></li>
+        <li><a href="#changelog">Changelog</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Sign in</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#library">Web design</a></li>
+        <li><a href="#library">Software &amp; AI</a></li>
+        <li><a href="#library">Graphic design</a></li>
+        <li><a href="#library">Brand systems</a></li>
+        <li><a href="#library">Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Connect</h3>
+      <ul>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">X</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="mailto:hello@qubix.space">Email</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qx-newsletter" id="newsletter">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <a href="#" style="display:flex;width:fit-content;align-items:center;gap:8px" aria-label="Qubix home"><img src="qubix-logo.png" alt="" width="28" height="28" style="border-radius:8px"><span style="font-size:16px;font-weight:600">Qubix</span></a>
+      <h3>Subscribe to the studio notes.</h3>
+      <p>Release updates and what we are building, once a month. No spam.</p>
+    </div>
+    <form onsubmit="return false" style="display:flex;gap:10px;flex-wrap:wrap">
+      <label for="newsletter-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+      <input id="newsletter-email" class="qx-input" type="email" placeholder="you@company.com" style="flex:1 1 220px">
+      <div class="qx-submit"><button type="submit">Subscribe</button></div>
+    </form>
+  </div>
+
+  <div class="qx-wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:32px 24px 8px;font-size:13px;color:var(--grey-200)">
+    <span>© 2026 Qubix Studio.</span>
+    <span style="display:inline-flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 8px rgba(89,212,153,.6)"></span>All systems operational</span>
+  </div>
+</footer>
+</body>
+</html>
